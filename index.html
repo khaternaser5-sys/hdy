@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08060f">
+<title>٦ أشكال لموقع هدية باسم اللي بتحبه 🎁</title>
+<meta name="description" content="ستة أشكال مختلفة لموقع هدية باسم اللي بتحبه: صور، أغنية، رسالة. كلمة السر: demo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="٦ أشكال لموقع هدية باسم اللي بتحبه 🎁">
+<meta property="og:description" content="اختار الشكل اللي على ذوقك — كلمة السر: demo">
+<meta property="og:image" content="img/galaxy.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#08060f;
+    --ink:#fff;
+    --ink2:rgba(255,255,255,.72);
+    --card:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.12);
+    --font:"Cairo","SF Arabic","Geeza Pro","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:104px;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(60% 38% at 85% -6%, rgba(143,123,255,.55), transparent 70%),
+      radial-gradient(55% 34% at 6% 12%, rgba(255,45,120,.38), transparent 70%),
+      radial-gradient(70% 40% at 50% 108%, rgba(95,240,227,.28), transparent 70%);
+  }
+  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:26px 16px 0}
+
+  header{text-align:center;padding:10px 4px 22px}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:7px 16px;border-radius:999px;font-size:14px;font-weight:800;
+    color:#ffd9e6;background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 0 30px rgba(255,45,120,.25) inset;
+  }
+  h1{
+    margin:16px 0 10px;
+    font-size:clamp(30px,9.6vw,52px);
+    line-height:1.28;font-weight:900;letter-spacing:-.5px;
+    background:linear-gradient(95deg,#fff 8%,#ffd1e2 34%,#c9b8ff 62%,#9df6ec 92%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 10px 34px rgba(143,123,255,.35));
+  }
+  .sub{margin:0 auto;max-width:30ch;font-size:16px;line-height:1.8;color:var(--ink2);font-weight:600}
+  .pass{
+    display:inline-flex;align-items:center;gap:10px;margin-top:18px;
+    padding:11px 18px;border-radius:16px;font-size:15px;font-weight:800;
+    background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.05));
+    border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 14px 40px rgba(0,0,0,.45);
+  }
+  .pass b{font-size:17px;letter-spacing:.06em;color:#9df6ec}
+  .pass span{color:var(--ink2);font-weight:700}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:8px 0 26px}
+  @media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+
+  .card{
+    display:block;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:8px 8px 12px;
+    box-shadow:0 18px 46px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.03) inset;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    animation:up .6s cubic-bezier(.2,1,.3,1) both;
+  }
+  .card:active{transform:scale(.975)}
+  .card:hover{border-color:rgba(255,255,255,.3);box-shadow:0 22px 60px rgba(0,0,0,.6),0 0 40px var(--glow)}
+  .shot{
+    position:relative;border-radius:16px;overflow:hidden;
+    aspect-ratio:420/908;background:#120b1d;
+    box-shadow:0 0 0 1px rgba(255,255,255,.09) inset, 0 10px 26px var(--glow);
+  }
+  .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+  .num{
+    position:absolute;top:8px;inset-inline-start:8px;z-index:2;
+    width:26px;height:26px;border-radius:50%;
+    display:grid;place-items:center;font-size:13px;font-weight:900;
+    color:#0a0713;background:linear-gradient(135deg,var(--c1),var(--c2));
+    box-shadow:0 6px 16px rgba(0,0,0,.45);
+  }
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:11px 6px 0}
+  .name{font-size:15px;font-weight:900;line-height:1.35;color:#fff}
+  .go{
+    flex:0 0 auto;font-size:12px;font-weight:800;color:#0a0713;
+    padding:5px 10px;border-radius:999px;
+    background:linear-gradient(135deg,var(--c1),var(--c2));
+    box-shadow:0 6px 18px var(--glow);
+  }
+  .name.en{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+
+  .card:nth-child(1){animation-delay:.05s}
+  .card:nth-child(2){animation-delay:.1s}
+  .card:nth-child(3){animation-delay:.15s}
+  .card:nth-child(4){animation-delay:.2s}
+  .card:nth-child(5){animation-delay:.25s}
+  .card:nth-child(6){animation-delay:.3s}
+  @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+  footer{text-align:center;padding:6px 0 34px;color:var(--ink2);font-size:14px;font-weight:700;line-height:1.9}
+  footer .heart{color:#ff5c97}
+
+  .cta{
+    position:fixed;inset-inline:0;bottom:0;z-index:5;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:linear-gradient(to top,rgba(8,6,15,.96) 45%,rgba(8,6,15,.55) 78%,transparent);
+    backdrop-filter:blur(6px);
+  }
+  .cta a{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    max-width:520px;margin:0 auto;min-height:56px;
+    border-radius:18px;text-decoration:none;
+    background:linear-gradient(135deg,#25d366,#12a150);
+    color:#04240f;font-size:16px;font-weight:900;
+    box-shadow:0 14px 34px rgba(37,211,102,.35), 0 2px 0 rgba(255,255,255,.25) inset;
+  }
+  .cta .n{font-weight:900;letter-spacing:.02em}
+  .cta svg{width:22px;height:22px;flex:0 0 auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="pill"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9S10.5 3.5 7.8 4.6C5.6 5.5 6.9 9 12 9zM12 9s1.5-5.5 4.2-4.4C18.4 5.5 17.1 9 12 9z"/></svg>٦ أشكال جاهزة</div>
+    <h1>موقع هدية باسم اللي بتحبه</h1>
+    <p class="sub">صوركم، أغنيتكم، ورسالة من قلبك… في موقع صغير بيوصل الإحساس من أول ثانية.</p>
+    <div class="pass"><span>كلمة السر</span> <b dir="ltr">demo</b></div>
+  </header>
+
+  <main class="grid">
+    <a class="card" style="--c1:#8f7bff;--c2:#7fe8ff;--glow:rgba(143,123,255,.35)" href="https://khaternaser5-sys.github.io/hdy-galaxy/" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">١</span><img src="img/galaxy.jpg" alt="شكل مجرة — موقع هدية بألوان بنفسجية سماوية" loading="lazy"></div>
+      <div class="meta"><span class="name">مجرة</span><span class="go">افتح ↗</span></div>
+    </a>
+
+    <a class="card" style="--c1:#d4af37;--c2:#f5e3a3;--glow:rgba(212,175,55,.32)" href="https://khaternaser5-sys.github.io/hdy-gold/" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">٢</span><img src="img/gold.jpg" alt="شكل الساعة الذهبية — موقع هدية بألوان دهبية" loading="lazy"></div>
+      <div class="meta"><span class="name">الساعة الذهبية</span><span class="go">افتح ↗</span></div>
+    </a>
+
+    <a class="card" style="--c1:#ff7fae;--c2:#b784f5;--glow:rgba(255,127,174,.35)" href="https://khaternaser5-sys.github.io/hdy-sakura/" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">٣</span><img src="img/sakura.jpg" alt="شكل حلم ساكورا — موقع هدية بألوان وردية" loading="lazy"></div>
+      <div class="meta"><span class="name">حلم ساكورا</span><span class="go">افتح ↗</span></div>
+    </a>
+
+    <a class="card" style="--c1:#5ff0e3;--c2:#bff9ff;--glow:rgba(95,240,227,.3)" href="https://khaternaser5-sys.github.io/hdy-ocean/" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">٤</span><img src="img/ocean.jpg" alt="شكل نسيم المحيط — موقع هدية بألوان زرقاء" loading="lazy"></div>
+      <div class="meta"><span class="name">نسيم المحيط</span><span class="go">افتح ↗</span></div>
+    </a>
+
+    <a class="card" style="--c1:#ff2d78;--c2:#ff9ec4;--glow:rgba(255,45,120,.35)" href="https://khaternaser5-sys.github.io/hdy-khater/" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">٥</span><img src="img/khater.jpg" alt="شكل khater — موقع هدية قلوب بلون ماجنتا" loading="lazy"></div>
+      <div class="meta"><span class="name en" dir="ltr">khater</span><span class="go">افتح ↗</span></div>
+    </a>
+
+    <a class="card" style="--c1:#e0246f;--c2:#ff8fb8;--glow:rgba(224,36,111,.32)" href="https://khaternaser5-sys.github.io/hdy-nahal/?v=3" target="_blank" rel="noopener">
+      <div class="shot"><span class="num">٦</span><img src="img/nahal.jpg" alt="شكل همسة — موقع هدية قلوب وردية" loading="lazy"></div>
+      <div class="meta"><span class="name">همسة</span><span class="go">افتح ↗</span></div>
+    </a>
+  </main>
+
+  <footer>
+    كل شكل بيتعمل باسم اللي بتحبه <span class="heart">&#9829;</span><br>
+    للطلب واتساب <span dir="ltr">01062206306</span>
+  </footer>
+</div>
+
+<div class="cta">
+  <a href="https://wa.me/201062206306" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.24-8.17 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.02 2.6.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+    اطلب موقع هدية · واتساب <span class="n" dir="ltr">01062206306</span>
+  </a>
+</div>
+</body>
+</html>
