@@ -1,0 +1,20 @@
+name: idx2
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sL -o /tmp/p.jpg https://khaternaser5-sys.github.io/hdy-lamsa/img/01.jpg
+          convert /tmp/p.jpg -resize 420x908 -background '#f7c6d2' -gravity center -extent 420x908 -quality 72 lamsa-thumb.jpg
+          ls -l lamsa-thumb.jpg
+          echo 'aW1wb3J0IGlvCnA9J2luZGV4Lmh0bWwnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpjYXJkID0gJycnICAgIDxhIGNsYXNzPSJjYXJkIiBzdHlsZT0iLS1jMTojZTk4YmE0Oy0tYzI6I2Y3YzZkMjstLWdsb3c6cmdiYSgyMzMsMTM5LDE2NCwuMzUpIiBocmVmPSJodHRwczovL2toYXRlcm5hc2VyNS1zeXMuZ2l0aHViLmlvL2hkeS1sYW1zYS8iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj4KICAgICAgPGRpdiBjbGFzcz0ic2hvdCI+PHNwYW4gY2xhc3M9Im51bSI+2ag8L3NwYW4+PGltZyBzcmM9ImxhbXNhLXRodW1iLmpwZyIgYWx0PSLYtNmD2YQg2YTZhdiz2Kkg4oCUINmF2YjZgti5INmH2K/ZitipINio2KPZhNmI2KfZhiDZiNix2K/ZitipINmG2KfYudmF2KkiIGxvYWRpbmc9ImxhenkiPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJtZXRhIj48c3BhbiBjbGFzcz0ibmFtZSI+2YTZhdiz2Kk8L3NwYW4+PHNwYW4gY2xhc3M9ImdvIj7Yp9mB2KrYrSDihpc8L3NwYW4+PC9kaXY+CiAgICA8L2E+CicnJwppZiAnaGR5LWxhbXNhJyBub3QgaW4gczoKICAgIHMgPSBzLnJlcGxhY2UoJyAgPC9tYWluPicsIGNhcmQgKyAnICA8L21haW4+JywgMSkKcyA9IHMucmVwbGFjZSgn2acg2KPYtNmD2KfZhCcsICfZqCDYo9i02YPYp9mEJykKcyA9IHMucmVwbGFjZSgn2LPYqNi52Kkg2KPYtNmD2KfZhCcsICfYqtmF2KfZhtmK2Kkg2KPYtNmD2KfZhCcpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2NhcmRzJywgcy5jb3VudCgnY2xhc3M9ImNhcmQiJykpCg==' | base64 -d > /tmp/f.py
+          python3 /tmp/f.py
+          grep -c hdy-lamsa index.html
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m idx2 || true
+          git push
