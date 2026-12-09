@@ -1,0 +1,19 @@
+name: idx3
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sL -o /tmp/p.jpg https://khaternaser5-sys.github.io/hdy-lamsa/img/01.jpg
+          ls -l /tmp/p.jpg
+          echo 'aW1wb3J0IGlvLCBvcywgc2h1dGlsCnRyeToKICAgIGZyb20gUElMIGltcG9ydCBJbWFnZQpleGNlcHQgRXhjZXB0aW9uOgogICAgb3Muc3lzdGVtKCdweXRob24zIC1tIHBpcCBpbnN0YWxsIC0tcXVpZXQgLS11c2VyIHBpbGxvdyA+L2Rldi9udWxsIDI+JjEnKQogICAgZnJvbSBQSUwgaW1wb3J0IEltYWdlCmltID0gSW1hZ2Uub3BlbignL3RtcC9wLmpwZycpLmNvbnZlcnQoJ1JHQicpCmltLnRodW1ibmFpbCgoNDIwLCA5MDgpKQpjID0gSW1hZ2UubmV3KCdSR0InLCAoNDIwLCA5MDgpLCAoMjQ3LCAxOTgsIDIxMCkpCmMucGFzdGUoaW0sICgoNDIwIC0gaW0ud2lkdGgpIC8vIDIsICg5MDggLSBpbS5oZWlnaHQpIC8vIDIpKQpjLnNhdmUoJ2xhbXNhLXRodW1iLmpwZycsICdKUEVHJywgcXVhbGl0eT03MikKcHJpbnQoJ3RodW1iJywgaW0uc2l6ZSkKcCA9ICdpbmRleC5odG1sJwpzID0gaW8ub3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKY2FyZCA9ICcnJyAgICA8YSBjbGFzcz0iY2FyZCIgc3R5bGU9Ii0tYzE6I2U5OGJhNDstLWMyOiNmN2M2ZDI7LS1nbG93OnJnYmEoMjMzLDEzOSwxNjQsLjM1KSIgaHJlZj0iaHR0cHM6Ly9raGF0ZXJuYXNlcjUtc3lzLmdpdGh1Yi5pby9oZHktbGFtc2EvIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciI+CiAgICAgIDxkaXYgY2xhc3M9InNob3QiPjxzcGFuIGNsYXNzPSJudW0iPtmoPC9zcGFuPjxpbWcgc3JjPSJsYW1zYS10aHVtYi5qcGciIGFsdD0i2LTZg9mEINmE2YXYs9ipIOKAlCDZhdmI2YLYuSDZh9iv2YrYqSDYqNij2YTZiNin2YYg2YjYsdiv2YrYqSDZhtin2LnZhdipIiBsb2FkaW5nPSJsYXp5Ij48L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ibWV0YSI+PHNwYW4gY2xhc3M9Im5hbWUiPtmE2YXYs9ipPC9zcGFuPjxzcGFuIGNsYXNzPSJnbyI+2KfZgdiq2K0g4oaXPC9zcGFuPjwvZGl2PgogICAgPC9hPgonJycKaWYgJ2hkeS1sYW1zYScgbm90IGluIHM6CiAgICBzID0gcy5yZXBsYWNlKCcgIDwvbWFpbj4nLCBjYXJkICsgJyAgPC9tYWluPicsIDEpCnMgPSBzLnJlcGxhY2UoJ9mnINij2LTZg9in2YQnLCAn2agg2KPYtNmD2KfZhCcpCnMgPSBzLnJlcGxhY2UoJ9iz2KjYudipINij2LTZg9in2YQnLCAn2KrZhdin2YbZitipINij2LTZg9in2YQnKQppby5vcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2NhcmRzJywgcy5jb3VudCgnY2xhc3M9ImNhcmQiJykpCg==' | base64 -d > /tmp/f.py
+          python3 /tmp/f.py
+          grep -c hdy-lamsa index.html || true
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m idx3 || true
+          git push
