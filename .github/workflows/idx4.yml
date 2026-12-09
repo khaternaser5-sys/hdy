@@ -1,0 +1,19 @@
+name: idx4
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sL -o lamsa-thumb.jpg https://khaternaser5-sys.github.io/hdy-lamsa/img/01.jpg
+          ls -l lamsa-thumb.jpg
+          echo 'aW1wb3J0IGlvCnAgPSAnaW5kZXguaHRtbCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmNhcmQgPSAnJycgICAgPGEgY2xhc3M9ImNhcmQiIHN0eWxlPSItLWMxOiNlOThiYTQ7LS1jMjojZjdjNmQyOy0tZ2xvdzpyZ2JhKDIzMywxMzksMTY0LC4zNSkiIGhyZWY9Imh0dHBzOi8va2hhdGVybmFzZXI1LXN5cy5naXRodWIuaW8vaGR5LWxhbXNhLyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiPgogICAgICA8ZGl2IGNsYXNzPSJzaG90Ij48c3BhbiBjbGFzcz0ibnVtIj7ZqDwvc3Bhbj48aW1nIHNyYz0ibGFtc2EtdGh1bWIuanBnIiBhbHQ9Iti02YPZhCDZhNmF2LPYqSDigJQg2YXZiNmC2Lkg2YfYr9mK2Kkg2KjYo9mE2YjYp9mGINmI2LHYr9mK2Kkg2YbYp9i52YXYqSIgbG9hZGluZz0ibGF6eSIgc3R5bGU9Im9iamVjdC1maXQ6Y29udGFpbjtiYWNrZ3JvdW5kOiNmN2M2ZDIiPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJtZXRhIj48c3BhbiBjbGFzcz0ibmFtZSI+2YTZhdiz2Kk8L3NwYW4+PHNwYW4gY2xhc3M9ImdvIj7Yp9mB2KrYrSDihpc8L3NwYW4+PC9kaXY+CiAgICA8L2E+CicnJwppZiAnaGR5LWxhbXNhJyBub3QgaW4gczoKICAgIHMgPSBzLnJlcGxhY2UoJyAgPC9tYWluPicsIGNhcmQgKyAnICA8L21haW4+JywgMSkKcyA9IHMucmVwbGFjZSgn2acg2KPYtNmD2KfZhCcsICfZqCDYo9i02YPYp9mEJykKcyA9IHMucmVwbGFjZSgn2LPYqNi52Kkg2KPYtNmD2KfZhCcsICfYqtmF2KfZhtmK2Kkg2KPYtNmD2KfZhCcpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnY2FyZHMnLCBzLmNvdW50KCdjbGFzcz0iY2FyZCInKSkKcHJpbnQoJ3RpdGxlJywgcy5zcGxpdCgnPHRpdGxlPicpWzFdLnNwbGl0KCc8L3RpdGxlPicpWzBdKQo=' | base64 -d > /tmp/f.py
+          python3 /tmp/f.py
+          grep -c hdy-lamsa index.html || true
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m idx4 || true
+          git push
