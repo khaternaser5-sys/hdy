@@ -1,0 +1,16 @@
+name: idx5
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'aW1wb3J0IGlvCnA9J2luZGV4Lmh0bWwnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQ9J29iamVjdC1maXQ6Y29udGFpbjtiYWNrZ3JvdW5kOiNmN2M2ZDInCm5ldz0nb2JqZWN0LWZpdDpjb3ZlcjtvYmplY3QtcG9zaXRpb246dG9wIGNlbnRlcicKaWYgb2xkIGluIHM6CiAgICBzPXMucmVwbGFjZShvbGQsbmV3KQogICAgcHJpbnQoJ3BhdGNoZWQnKQplbGlmIG5ldyBpbiBzOgogICAgcHJpbnQoJ2FscmVhZHknKQplbHNlOgogICAgcHJpbnQoJ1BBVFRFUk4gTUlTU0lORycpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2NhcmRzJywgcy5jb3VudCgnY2xhc3M9ImNhcmQiJykpCg==' | base64 -d > /tmp/i.py
+          python3 /tmp/i.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m idx5 || true
+          git push
