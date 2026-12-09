@@ -1,0 +1,17 @@
+name: idx
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sed -i 's#<span class="name en" dir="ltr">khater</span>#<span class="name">شوق</span>#' index.html
+          sed -i 's#alt="شكل khater#alt="شكل شوق#' index.html
+          grep -c 'شوق' index.html
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m idx || true
+          git push
